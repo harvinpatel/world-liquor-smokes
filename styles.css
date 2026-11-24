@@ -264,6 +264,36 @@ body {
 .spot-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .spot-price { font-weight: 900; font-size: 1.25rem; color: #e9c767; white-space: nowrap; }
 
+/* ---------- Specials / Deals ---------- */
+.deal-group {
+  background: var(--red); color: #fff; text-align: center;
+  font-size: 1.05rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
+  padding: 0.6rem 1rem; border-radius: 8px; margin: 2rem 0 0;
+}
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem; margin-top: 1.25rem;
+}
+.deal-card {
+  background: linear-gradient(180deg, #202027 0%, var(--card) 100%);
+  border: 1px solid rgba(255,72,88,0.35);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.4rem 1.4rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.deal-card:hover { transform: translateY(-4px); border-color: rgba(255,72,88,0.7); }
+.deal-card h4 { font-size: 1.1rem; font-weight: 800; margin-bottom: 0.5rem; }
+.deal-size { color: var(--muted); font-weight: 600; font-size: 0.95rem; white-space: nowrap; }
+.deal-prices { display: flex; align-items: baseline; gap: 0.7rem; flex-wrap: wrap; }
+.deal-was { color: var(--muted); text-decoration: line-through; font-size: 1rem; }
+.deal-now { color: #ff4858; font-weight: 900; font-size: 1.9rem; }
+.deal-save {
+  display: inline-block; margin-top: 0.8rem;
+  background: var(--red); color: #fff; font-weight: 700; font-size: 0.85rem;
+  padding: 0.25rem 0.7rem; border-radius: 999px;
+}
+
 /* ---------- Catalogue ---------- */
 #catalogue-search {
   width: 100%; max-width: 560px; display: block; margin: 0 auto 1.8rem;

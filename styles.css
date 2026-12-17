@@ -310,3 +310,9 @@ body {
 }
 .catalogue-list { list-style: none; padding: 0; margin: 0.6rem 0 0; columns: 3 220px; column-gap: 2.5rem; }
 .catalogue-list li { padding: 0.3rem 0; break-inside: avoid; border-bottom: 1px solid #f0e9e9; }
+
+/* ---------- Christmas sale banner ---------- */
+.sale-banner { display: grid; grid-template-columns: minmax(240px, 380px) 1fr; gap: 1.5rem; align-items: start; margin-top: 1.5rem; }
+.sale-banner img { width: 100%; border-radius: var(--radius); border: 1px solid rgba(255,72,88,0.35); display: block; }
+.sale-offers { margin-top: 0; grid-template-columns: 1fr; }
+@media (max-width: 720px) { .sale-banner { grid-template-columns: 1fr; } }
